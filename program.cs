@@ -19,7 +19,8 @@ class Program
             Console.Write("Scan item (or type 'total'): ");
             string input = Console.ReadLine();
 
-            if (input.ToLower() == "total")
+            // null means the input ended, for example a piped file without a "total" line.
+            if (input == null || input.ToLower() == "total")
             {
                 Console.WriteLine("\nFinal Total: " + checkout.CalculateTotal());
                 break;
