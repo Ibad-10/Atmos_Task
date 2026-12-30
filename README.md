@@ -9,6 +9,12 @@ A simple command-line supermarket checkout system that calculates the total pric
 - **Total Calculation**: The system calculates the final total based on the items scanned, considering both regular prices and any applicable special offers.
 - **Invalid SKU Handling**: The system handles invalid SKUs by prompting the user to try again.
 
+## Running
+
+You need the [.NET 10 SDK](https://dotnet.microsoft.com/download).
+
+    dotnet run
+
 ## Code Structure
 
 ### Classes
